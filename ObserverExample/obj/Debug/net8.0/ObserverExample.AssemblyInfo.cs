@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ObserverExample")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd48847fc5aea17144bbfd243e9c8048593f1468")]
 [assembly: System.Reflection.AssemblyProductAttribute("ObserverExample")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ObserverExample")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

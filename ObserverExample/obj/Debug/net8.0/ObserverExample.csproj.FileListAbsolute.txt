@@ -12,3 +12,4 @@ C:\Users\USER\Projetos\ObserverExample\ObserverExample\obj\Debug\net8.0\refint\O
 C:\Users\USER\Projetos\ObserverExample\ObserverExample\obj\Debug\net8.0\ObserverExample.pdb
 C:\Users\USER\Projetos\ObserverExample\ObserverExample\obj\Debug\net8.0\ObserverExample.genruntimeconfig.cache
 C:\Users\USER\Projetos\ObserverExample\ObserverExample\obj\Debug\net8.0\ref\ObserverExample.dll
+C:\Users\USER\Projetos\ObserverExample\ObserverExample\obj\Debug\net8.0\ObserverExample.sourcelink.json
